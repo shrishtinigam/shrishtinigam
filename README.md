@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @shrishtinigam
-- 👀 I’m interested in distributed systems and large language models
-- 🌱 I’m currently learning and working on mastering TensorFlow
-- 💞️ I’m looking for people interested in LLM's and cloud computing
+- 👀 I’m interested in Applied AI
 - 📫 Reach me on mehershrishtinigam@gmail.com
 
 <!---
